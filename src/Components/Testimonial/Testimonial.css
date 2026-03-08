@@ -1,0 +1,87 @@
+.Testimonial {
+  padding: 40px 5%;
+}
+
+.Testimonial .container {
+  position: relative;
+  width: 90%;
+  margin-inline: auto;
+}
+
+/* ===== Navigation Buttons ===== */
+.Testimonial .container .prev_btn,
+.Testimonial .container .next_btn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  padding: 15px;
+  width: 30px;
+  border-radius: 50%;
+  cursor: pointer;
+  background: #212ea0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 99;
+}
+
+.Testimonial .container .next_btn {
+  right: 0;
+}
+
+.Testimonial .container .prev_btn {
+  left: 0;
+}
+
+/* ===== Slider ===== */
+.Testimonial .container .slider {
+  overflow: hidden;
+}
+
+.Testimonial .container .slider ul {
+  list-style: none;
+  display: flex;
+  width: 200%;
+  transition: transform 0.5s ease-in-out;
+  margin: 0;
+  padding: 0;
+}
+
+.Testimonial .container .slider ul li {
+  flex-basis: 50%;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+/* ===== Slide Content ===== */
+.Testimonial .container .slider ul li .slide {
+  background: #fff;
+  border-radius: 10px;
+  padding: 60px;
+}
+
+.Testimonial .container .slider ul li .slide .std_info {
+  display: flex;
+  align-items: center;
+}
+
+.textBlue {
+  color: #212ea0;
+  margin: auto;
+  font-weight: 600;
+}
+
+.textGray {
+  color: #555;
+  margin-top: 20px;
+  line-height: 1.6;
+}
+
+/* ===== Student Image ===== */
+.Testimonial .container .slider ul li .slide .std_info .std_img {
+  border: 4px solid #212ea0;
+  width: 85px;
+  height: 85px;
+  margin-right: 20px;
+  border-radius: 50%;
+}

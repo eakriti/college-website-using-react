@@ -1,0 +1,54 @@
+.Contact {
+  padding: 40px 0px;
+}
+
+.Contact .container {
+  width: 90%;
+  margin-inline: auto;
+  display: flex;
+  /* align-items: center; */
+  justify-content: space-around;
+  gap: 40px;
+
+}
+
+.Contact h3,
+h1 {
+  color: #333;
+  margin-top: 10px;
+    justify-content: center;
+  align-items: center;
+  display: flex;
+
+}
+.Contact_social{
+  flex-basis: 48%;
+}
+
+.textGray {
+  color: gray;
+  margin-top: 20px;
+}
+
+.Contact_social h2 {
+  color: #333;
+}
+
+.Contact_social img {
+  width: 50px;
+  padding: 0px 10px;
+}
+.Contact_social ul {
+  list-style: none;
+}
+.Contact_social ul li {
+  display: flex;
+  align-items: center;
+}
+.Contact_social ul li img {
+  width: 30px;
+  margin-right: 10px;
+}
+.textGray  {
+  color: gray;
+}
